@@ -33,6 +33,7 @@ participles/          one exercise (class 6A)
   data.js             all questions and explanations
 7a-word-formation-1/  another exercise (class 7A)
 1has-word-order-1/    another exercise (class 1.HAS)
+7a-conditionals-1/    another exercise (class 7A)
 ```
 
 ## Add a class
@@ -46,6 +47,8 @@ Add one line to `CLASSES` in `topics.js`, for example `{ id: "4A", title: "Class
 3. In the new folder's `index.html`, change the `<title>` and the link in the header (`class.html?c=7A` and `Class 7A`).
 4. Add an entry to `TOPICS` in `topics.js` (`id` and `class` must match `data.js`).
 5. Commit and push. The class page shows the new exercise automatically.
+
+Optional: add `overview: { title, lines: [...] }` to `data.js` to show a "Quick refresher" box on the first screen (see `7a-conditionals-1/data.js`).
 
 Question types: multiple choice with one correct answer (written **first** in the `options` list; the engine shuffles them) and typed answers with a list of accepted spellings.
 

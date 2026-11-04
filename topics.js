@@ -37,5 +37,13 @@ window.TOPICS = [
     desc: "Where do place and time go in an English sentence? Short sentences with easy words.",
     path: "1has-word-order-1/",
     time: "about 10 minutes"
+  },
+  {
+    id: "7a-conditionals-1",
+    class: "7A",
+    title: "Conditionals",
+    desc: "Refresh conditionals 0 to 3: match the if-clause and the main clause, then decide which conditional to use.",
+    path: "7a-conditionals-1/",
+    time: "about 15 minutes"
   }
 ];
