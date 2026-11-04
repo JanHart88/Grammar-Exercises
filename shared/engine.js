@@ -94,6 +94,10 @@
       h("section", null,
         h("h1", { tabindex: "-1", "data-focus": "", text: T.title }),
         T.intro.map((t) => h("p", { class: "lede" }, md(t))),
+        // optional overview box on the first screen: T.overview = { title, lines: [...] }
+        T.overview && T.overview.lines ? h("div", { class: "rule" },
+          h("h3", { text: T.overview.title || "Quick refresher" }),
+          h("ul", null, T.overview.lines.map((r) => h("li", null, md(r))))) : null,
         h("ul", { class: "part-list" },
           T.parts.map((p, i) => h("li", null,
             h("span", null, "Part " + (i + 1) + ": " + p.title),
