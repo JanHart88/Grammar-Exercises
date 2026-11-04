@@ -3,23 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Conditionals: practice</title>
-  <meta name="description" content="Interactive practice for conditionals 0 to 3: matching the if-clause and the main clause, and choosing the right conditional.">
+  <title>Grammar practice</title>
+  <meta name="description" content="Short interactive grammar exercises with instant explanations.">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="../shared/style.css">
+  <link rel="stylesheet" href="shared/style.css">
 </head>
 <body>
-  <a class="skip" href="#app">Skip to the exercise</a>
+  <a class="skip" href="#app">Skip to the classes</a>
   <header class="top">
-    <a href="../class.html?c=7A">Class 7A</a>
-    <a class="brand" href="../index.html">Grammar practice</a>
+    <span class="brand">Grammar practice</span>
   </header>
   <main id="app" tabindex="-1">
-    <noscript><p>This exercise needs JavaScript. Please turn it on in your browser.</p></noscript>
+    <h1>Pick your class</h1>
+    <p class="lede">Short grammar exercises. After every answer you get a short explanation, so you learn from your mistakes.</p>
+    <ul class="topic-list" id="classes"></ul>
+    <noscript><p>These exercises need JavaScript. Please turn it on in your browser.</p></noscript>
   </main>
   <footer>Nothing you type here is stored or sent anywhere.</footer>
-  <script src="../shared/code.js"></script>
-  <script src="data.js"></script>
-  <script src="../shared/engine.js"></script>
+  <script src="topics.js"></script>
+  <script src="shared/hub.js"></script>
+  <script>window.PracticeHub.renderClasses(document.getElementById("classes"));</script>
 </body>
 </html>
