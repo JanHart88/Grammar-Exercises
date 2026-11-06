@@ -34,6 +34,7 @@ participles/          one exercise (class 6A)
 7a-word-formation-1/  another exercise (class 7A)
 1has-word-order-1/    another exercise (class 1.HAS)
 7a-conditionals-1/    another exercise (class 7A)
+1has-present-progressive-1/  another exercise (class 1.HAS)
 ```
 
 ## Add a class

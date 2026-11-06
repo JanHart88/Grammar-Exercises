@@ -45,5 +45,13 @@ window.TOPICS = [
     desc: "Refresh conditionals 0 to 3: match the if-clause and the main clause, then decide which conditional to use.",
     path: "7a-conditionals-1/",
     time: "about 15 minutes"
+  },
+  {
+    id: "1has-present-progressive-1",
+    class: "1.HAS",
+    title: "Present Progressive",
+    desc: "What is happening now? Positive sentences, negative sentences and questions with easy words.",
+    path: "1has-present-progressive-1/",
+    time: "about 15 minutes"
   }
 ];
