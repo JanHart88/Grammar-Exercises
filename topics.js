@@ -53,5 +53,21 @@ window.TOPICS = [
     desc: "What is happening now? Positive sentences, negative sentences and questions with easy words.",
     path: "1has-present-progressive-1/",
     time: "about 15 minutes"
+  },
+  {
+    id: "6a-simple-progressive-1",
+    class: "6A",
+    title: "Simple or Progressive?",
+    desc: "Present simple or progressive, past simple or progressive, then all four tenses mixed. With state verbs and when/while.",
+    path: "6a-simple-progressive-1/",
+    time: "about 20 minutes"
+  },
+  {
+    id: "6a-adjectives-adverbs-1",
+    class: "6A",
+    title: "Adjectives and Adverbs",
+    desc: "Adjective or adverb? Forming adverbs, and adverbs that describe adjectives and other adverbs, not only verbs.",
+    path: "6a-adjectives-adverbs-1/",
+    time: "about 20 minutes"
   }
 ];
